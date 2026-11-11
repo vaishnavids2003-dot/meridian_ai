@@ -111,5 +111,5 @@ def ask_question(query: str, retriever_type: str = "similarity") -> str:
     """Answer a question using the documents stored in the vector store."""
     log.info("RAG query received", query=query, retriever_type=retriever_type)
     answer = build_rag_chain(retriever_type).invoke(query)
-    log.info("RAG answer generated", answer=answer)
+    log.info("RAG answer generated", answer=answer) 
     return answer
